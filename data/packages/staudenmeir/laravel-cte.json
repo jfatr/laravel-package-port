@@ -1,0 +1,15 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "staudenmeir/laravel-cte",
+    "description": "Laravel queries with common table expressions",
+    "repository": "https://github.com/staudenmeir/laravel-cte",
+    "first_party": false,
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-cte-rs",
+            "url": "https://github.com/jfatr/laravel-cte-rs",
+            "notes": "Plain, recursive and materialized expressions, custom columns, cycle detection and recursion limits on select, insert, update and delete queries, with rows read into models. Model queries with expressions can't eager load, and there's no `Model::from('tree')`, because laravel-rust 0.2 has neither."
+        }
+    }
+}
