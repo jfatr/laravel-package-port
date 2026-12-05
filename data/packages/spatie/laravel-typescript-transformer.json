@@ -4,5 +4,12 @@
     "description": "Transform your PHP structures to TypeScript types",
     "repository": "https://github.com/spatie/laravel-typescript-transformer",
     "first_party": false,
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "ported",
+            "name": "laravel-typescript-transformer",
+            "url": "https://github.com/jfatr/laravel-typescript-transformer-rs",
+            "notes": "Generates TypeScript types from #[typescript] models, enums and data structs, built on ts-rs. Collects only marked types (Rust has no reflection), and has no Spatie enum/state transformers."
+        }
+    }
 }
