@@ -9,7 +9,10 @@
             "status": "needs-port"
         },
         "rust": {
-            "status": "needs-port"
+            "status": "ported",
+            "name": "laravel-adjacency-list",
+            "url": "https://github.com/jfatr/laravel-adjacency-list-rs",
+            "notes": "Tree relationships (ancestors, descendants, bloodline, siblings, tree, treeOf) with WITH RECURSIVE on SQLite, PostgreSQL and MySQL. Graphs (HasGraphRelationships) and eager loading of the recursive relationships aren't ported."
         }
     }
 }
